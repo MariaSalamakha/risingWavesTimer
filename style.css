@@ -3,7 +3,7 @@ body {
 }
 h1 {
     color: #47A2A0;
-    font-size: 40px;
+    font-size: 45px;
     font-family: "Audiowide", sans-serif;
     font-weight: 400;
     opacity: 0;
@@ -14,38 +14,36 @@ h1 {
 .header {
     display: flex;
     justify-content: space-evenly;
-    margin-top: 10px;
+    margin-top: 5px;
     margin-bottom: -5px;
 }
 .main {
     display: flex;
-    justify-content:space-around;
-    padding: 5px;
+    justify-content: space-evenly;
+    padding: 1px;
     margin: 1px;
 }
 .imageBtn {
     border: none;
-    width: 30px;
+    width: 27px;
     height: 30px;
 }
 .plusMinus {
     align-self: center;
     border: none;
     background-color:  RGB(179, 208 , 216);
-    border-radius: 120px;
-    height: 37px;
+    border-radius: 50%;
 }
 .plusMinus:hover {
     background: linear-gradient(to right, #ACB6E5, #74ebd5);
 }
-
 h3 {
-    font-size: 12px;
+    font-size: 15px;
     color: #47A2A0;
     font-family: "Audiowide", sans-serif;
 }
 .four {
-    font-size: 18px;
+    font-size: 17px;
 }
 .btnStartStop {
     background: #414d0b;
@@ -58,4 +56,19 @@ h3 {
     font-weight: bold;
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     border: none;
+}
+
+@media all and (max-width:800px) {
+    h3 {
+    font-size: 12px;
+}
+    h1 {
+    font-size: 40px;
+}
+.main {
+    display: flex;
+    justify-content:space-around;
+    padding: 5px;
+    margin: 1px;
+}
 }
